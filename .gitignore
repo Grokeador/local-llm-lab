@@ -1,0 +1,17 @@
+# Model weights & artifacts (too large / not for git)
+*.gguf
+*.imatrix
+*.bin
+*.safetensors
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

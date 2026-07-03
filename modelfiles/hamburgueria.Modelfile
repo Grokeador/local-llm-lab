@@ -1,0 +1,17 @@
+FROM C:\llama\models\hamburgueria-Q4_K_M.gguf
+
+# Modelfile "nudo" (nessun system di persona): lo stile deve venire dal LoRA.
+# TEMPLATE ChatML di Qwen scritto ESPLICITO: il GGUF di Unsloth non lo fa riconoscere
+# a Ollama, quindi glielo imponiamo noi (e' il formato con cui il modello e' stato addestrato).
+TEMPLATE """{{ if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}{{ if .Prompt }}<|im_start|>user
+{{ .Prompt }}<|im_end|>
+{{ end }}<|im_start|>assistant
+{{ .Response }}<|im_end|>
+"""
+PARAMETER stop "<|im_start|>"
+PARAMETER stop "<|im_end|>"
+PARAMETER num_thread 4
+PARAMETER num_gpu 0
+PARAMETER temperature 0.7
