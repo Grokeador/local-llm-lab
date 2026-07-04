@@ -24,6 +24,7 @@ choice visible.
 | [`lora/`](lora/) | A LoRA fine-tuning experiment: the training dataset (JSONL) + a ready-to-run **Google Colab notebook** (Unsloth). |
 | [`rag/`](rag/) | A working **RAG** pipeline (retrieval + generation) and an embeddings demo, using a multilingual embedding model. |
 | [`eval/`](eval/) | A tiny **pass@1 benchmark** that *executes* generated code instead of judging it by eye. |
+| [`code-assistant/`](code-assistant/) | A **RAG-grounded pydantic helper** that answers with the correct v2 API instead of hallucinating deprecated v1 methods. |
 
 ## Results — honest
 

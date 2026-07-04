@@ -4,6 +4,10 @@
 *.bin
 *.safetensors
 
+# Cached embedding index (derived, large — rebuilt by code_assistant.py)
+pydantic_index.json
+*_index.json
+
 # Python
 __pycache__/
 *.pyc
